@@ -1,6 +1,6 @@
 addon.name    = 'slipkeeper';
 addon.author  = 'sarthax';
-addon.version = '0.4.1';
+addon.version = '0.4.2';
 addon.desc    = 'Stores and retrieves storage slip items with the Porter Moogle and moves them between bags.';
 
 require('common');
@@ -42,7 +42,7 @@ function app.name(id)
     return '#' .. tostring(id);
 end
 
--- Mog House flag, the same scan as the Porter and GardenKeeper addons.
+-- Mog House flag, the same scan as the Porter addon.
 local zone_flags, zone_offset = 0, 0;
 if (ashita.memory) then
     zone_flags = ashita.memory.find('FFXiMain.dll', 0,
